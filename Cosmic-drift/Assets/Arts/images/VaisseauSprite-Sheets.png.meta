@@ -1,0 +1,1476 @@
+fileFormatVersion: 2
+guid: 1fca13443a0f2b649bfc760d9220442e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8393354192393710121
+    second: VaisseauSprite-Sheets_0
+  - first:
+      213: -1768536731452440797
+    second: VaisseauSprite-Sheets_1
+  - first:
+      213: -2281601030590011779
+    second: VaisseauSprite-Sheets_2
+  - first:
+      213: -1060845555241130407
+    second: VaisseauSprite-Sheets_3
+  - first:
+      213: -9025434552850171643
+    second: VaisseauSprite-Sheets_4
+  - first:
+      213: 7410985177836628126
+    second: VaisseauSprite-Sheets_5
+  - first:
+      213: 3195533434177176577
+    second: VaisseauSprite-Sheets_6
+  - first:
+      213: 2094790724056269885
+    second: VaisseauSprite-Sheets_7
+  - first:
+      213: 5538884491459202562
+    second: VaisseauSprite-Sheets_8
+  - first:
+      213: 3274204699004112995
+    second: VaisseauSprite-Sheets_9
+  - first:
+      213: -4357948955719637813
+    second: VaisseauSprite-Sheets_10
+  - first:
+      213: 6201533475517183503
+    second: VaisseauSprite-Sheets_11
+  - first:
+      213: 1333904559521750569
+    second: VaisseauSprite-Sheets_12
+  - first:
+      213: 1752639545300220775
+    second: VaisseauSprite-Sheets_13
+  - first:
+      213: 5002482367763263338
+    second: VaisseauSprite-Sheets_14
+  - first:
+      213: 7603816922226920036
+    second: VaisseauSprite-Sheets_15
+  - first:
+      213: -4202481443022518661
+    second: VaisseauSprite-Sheets_16
+  - first:
+      213: -2558132346187753799
+    second: VaisseauSprite-Sheets_17
+  - first:
+      213: 5324938902850505491
+    second: VaisseauSprite-Sheets_18
+  - first:
+      213: -1323277462199176280
+    second: VaisseauSprite-Sheets_19
+  - first:
+      213: 2625855528120680520
+    second: VaisseauSprite-Sheets_20
+  - first:
+      213: -5027464856485790955
+    second: VaisseauSprite-Sheets_21
+  - first:
+      213: -8155131525140871591
+    second: VaisseauSprite-Sheets_22
+  - first:
+      213: -3063304868807184761
+    second: VaisseauSprite-Sheets_23
+  - first:
+      213: -5771262085236329636
+    second: VaisseauSprite-Sheets_24
+  - first:
+      213: -8601252234858796308
+    second: VaisseauSprite-Sheets_25
+  - first:
+      213: 1061018030058999457
+    second: VaisseauSprite-Sheets_26
+  - first:
+      213: 5805161642379296603
+    second: VaisseauSprite-Sheets_27
+  - first:
+      213: -8133821420686950201
+    second: VaisseauSprite-Sheets_28
+  - first:
+      213: -5100715519437541562
+    second: VaisseauSprite-Sheets_29
+  - first:
+      213: -6583677153230681770
+    second: VaisseauSprite-Sheets_30
+  - first:
+      213: -1340836259013481705
+    second: VaisseauSprite-Sheets_31
+  - first:
+      213: -4894779912148970287
+    second: VaisseauSprite-Sheets_32
+  - first:
+      213: -2706063644658165515
+    second: VaisseauSprite-Sheets_33
+  - first:
+      213: 4524343674811189461
+    second: VaisseauSprite-Sheets_34
+  - first:
+      213: 4487690565686140963
+    second: VaisseauSprite-Sheets_35
+  - first:
+      213: 386872459604326340
+    second: VaisseauSprite-Sheets_36
+  - first:
+      213: 2284527171562326217
+    second: VaisseauSprite-Sheets_37
+  - first:
+      213: 1234650672485905312
+    second: VaisseauSprite-Sheets_38
+  - first:
+      213: -6489035122649952234
+    second: VaisseauSprite-Sheets_39
+  - first:
+      213: -3527041742563435138
+    second: VaisseauSprite-Sheets_40
+  - first:
+      213: 6507886524269619649
+    second: VaisseauSprite-Sheets_41
+  - first:
+      213: -7277596378101888449
+    second: VaisseauSprite-Sheets_42
+  - first:
+      213: -1192613612879060739
+    second: VaisseauSprite-Sheets_43
+  - first:
+      213: -5400503653208187356
+    second: VaisseauSprite-Sheets_44
+  - first:
+      213: -1072016975562229430
+    second: VaisseauSprite-Sheets_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 348
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d55658f4d0d48b80800000000000000
+      internalID: -8393354192393710121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 348
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ffb8d7635e477e0800000000000000
+      internalID: -1768536731452440797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_2
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 342
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76648c73ff1650e0800000000000000
+      internalID: -2281601030590011779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 342
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956ec4e869e1741f0800000000000000
+      internalID: -1060845555241130407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_4
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 342
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50934ddc7173fb280800000000000000
+      internalID: -9025434552850171643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 342
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9823a011cb19d660800000000000000
+      internalID: 7410985177836628126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_6
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 342
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104c30c4ab0d85c20800000000000000
+      internalID: 3195533434177176577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_7
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 342
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34482a9011321d10800000000000000
+      internalID: 2094790724056269885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_8
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 342
+        width: 78
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e885549121edc40800000000000000
+      internalID: 5538884491459202562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 279
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3601e0683df407d20800000000000000
+      internalID: 3274204699004112995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 267
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4eb01a3847583c0800000000000000
+      internalID: -4357948955719637813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_11
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 267
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0635eeb6d5401650800000000000000
+      internalID: 6201533475517183503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 267
+        width: 62
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e519a212bf28210800000000000000
+      internalID: 1333904559521750569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_13
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 267
+        width: 61
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bfbec6160a25810800000000000000
+      internalID: 1752639545300220775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_14
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 267
+        width: 61
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f2fad85336c6540800000000000000
+      internalID: 5002482367763263338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_15
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 267
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a807a343f268960800000000000000
+      internalID: 7603816922226920036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 200
+        width: 53
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76c87da469cda5c0800000000000000
+      internalID: -4202481443022518661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_17
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 195
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6da094f20bf7cd0800000000000000
+      internalID: -2558132346187753799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_18
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 195
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b001b28bbf5e940800000000000000
+      internalID: 5324938902850505491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_19
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 195
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3765eb826c2ade0800000000000000
+      internalID: -1323277462199176280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_20
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 195
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8400121c0b9e07420800000000000000
+      internalID: 2625855528120680520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_21
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 195
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b7764895bda3ab0800000000000000
+      internalID: -5027464856485790955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_22
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 195
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956836be51723de80800000000000000
+      internalID: -8155131525140871591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_23
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 195
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ee500b374fc75d0800000000000000
+      internalID: -3063304868807184761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_24
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 195
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53fecff5bb58efa0800000000000000
+      internalID: -5771262085236329636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_25
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 128
+        width: 63
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceae4bde9a632a880800000000000000
+      internalID: -8601252234858796308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_26
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 122
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae83fdd64e79be00800000000000000
+      internalID: 1061018030058999457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_27
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 122
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fbdb5b1c3109050800000000000000
+      internalID: 5805161642379296603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_28
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 122
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0cd71438cde1f80800000000000000
+      internalID: -8133821420686950201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_29
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 122
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f6a93824e9639b0800000000000000
+      internalID: -5100715519437541562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_30
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 122
+        width: 59
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65984ddc28412a4a0800000000000000
+      internalID: -6583677153230681770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_31
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 122
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ba987c684646de0800000000000000
+      internalID: -1340836259013481705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_32
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 122
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d494a28a9f321cb0800000000000000
+      internalID: -4894779912148970287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_33
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 122
+        width: 60
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f81d88d371227ad0800000000000000
+      internalID: -2706063644658165515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_34
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 55
+        width: 59
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d808eae992b9ce30800000000000000
+      internalID: 4524343674811189461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_35
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 94
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320289deaca774e30800000000000000
+      internalID: 4487690565686140963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_36
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 55
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7f818c3727e5500800000000000000
+      internalID: 386872459604326340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_37
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 55
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c843bccb5544bf10800000000000000
+      internalID: 2284527171562326217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_38
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 41
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a33833ce3c522110800000000000000
+      internalID: 1234650672485905312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_39
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 55
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6109a63bfe052f5a0800000000000000
+      internalID: -6489035122649952234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 56
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d1882e83e6d0fc0800000000000000
+      internalID: -3527041742563435138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 56
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c964a54058a05a50800000000000000
+      internalID: 6507886524269619649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_42
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 55
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a419807a8c00b90800000000000000
+      internalID: -7277596378101888449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_43
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 55
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df06c02ec3cf27fe0800000000000000
+      internalID: -1192613612879060739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_44
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 47
+        width: 59
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e935e5a8e8d05b0800000000000000
+      internalID: -5400503653208187356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_45
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 46
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49bc629d3e6f11f0800000000000000
+      internalID: -1072016975562229430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_46
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 41
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb485e0d5f6930848b21d81b0d5ff288
+      internalID: -447083735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_47
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 52
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b4b6d88032700408d2aa3824c85596
+      internalID: 1826553092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_48
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 43
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24ea2e467b9058c438aafe05d4c39f34
+      internalID: 1291824591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_49
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 42
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e6eaaaba3bf514aac566b67f4dd3fe
+      internalID: -290752062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_50
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 42
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49f47ebecc8f7f4e8845f77938d9842
+      internalID: 1596857447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_51
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 41
+        width: 32
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d96325b63fcf546ac1fc7f7d93135e
+      internalID: 1151048956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VaisseauSprite-Sheets_52
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 41
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85b87d6380fc8b448bbbce94b87d7c28
+      internalID: -772848157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 878986f30ca5afc4f91da3d4d3d21c49
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":7.0,"y":34.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VaisseauSprite-Sheets_0: -8393354192393710121
+      VaisseauSprite-Sheets_1: -1768536731452440797
+      VaisseauSprite-Sheets_10: -4357948955719637813
+      VaisseauSprite-Sheets_11: 6201533475517183503
+      VaisseauSprite-Sheets_12: 1333904559521750569
+      VaisseauSprite-Sheets_13: 1752639545300220775
+      VaisseauSprite-Sheets_14: 5002482367763263338
+      VaisseauSprite-Sheets_15: 7603816922226920036
+      VaisseauSprite-Sheets_16: -4202481443022518661
+      VaisseauSprite-Sheets_17: -2558132346187753799
+      VaisseauSprite-Sheets_18: 5324938902850505491
+      VaisseauSprite-Sheets_19: -1323277462199176280
+      VaisseauSprite-Sheets_2: -2281601030590011779
+      VaisseauSprite-Sheets_20: 2625855528120680520
+      VaisseauSprite-Sheets_21: -5027464856485790955
+      VaisseauSprite-Sheets_22: -8155131525140871591
+      VaisseauSprite-Sheets_23: -3063304868807184761
+      VaisseauSprite-Sheets_24: -5771262085236329636
+      VaisseauSprite-Sheets_25: -8601252234858796308
+      VaisseauSprite-Sheets_26: 1061018030058999457
+      VaisseauSprite-Sheets_27: 5805161642379296603
+      VaisseauSprite-Sheets_28: -8133821420686950201
+      VaisseauSprite-Sheets_29: -5100715519437541562
+      VaisseauSprite-Sheets_3: -1060845555241130407
+      VaisseauSprite-Sheets_30: -6583677153230681770
+      VaisseauSprite-Sheets_31: -1340836259013481705
+      VaisseauSprite-Sheets_32: -4894779912148970287
+      VaisseauSprite-Sheets_33: -2706063644658165515
+      VaisseauSprite-Sheets_34: 4524343674811189461
+      VaisseauSprite-Sheets_35: 4487690565686140963
+      VaisseauSprite-Sheets_36: 386872459604326340
+      VaisseauSprite-Sheets_37: 2284527171562326217
+      VaisseauSprite-Sheets_38: 1234650672485905312
+      VaisseauSprite-Sheets_39: -6489035122649952234
+      VaisseauSprite-Sheets_4: -9025434552850171643
+      VaisseauSprite-Sheets_40: -3527041742563435138
+      VaisseauSprite-Sheets_41: 6507886524269619649
+      VaisseauSprite-Sheets_42: -7277596378101888449
+      VaisseauSprite-Sheets_43: -1192613612879060739
+      VaisseauSprite-Sheets_44: -5400503653208187356
+      VaisseauSprite-Sheets_45: -1072016975562229430
+      VaisseauSprite-Sheets_46: -447083735
+      VaisseauSprite-Sheets_47: 1826553092
+      VaisseauSprite-Sheets_48: 1291824591
+      VaisseauSprite-Sheets_49: -290752062
+      VaisseauSprite-Sheets_5: 7410985177836628126
+      VaisseauSprite-Sheets_50: 1596857447
+      VaisseauSprite-Sheets_51: 1151048956
+      VaisseauSprite-Sheets_52: -772848157
+      VaisseauSprite-Sheets_6: 3195533434177176577
+      VaisseauSprite-Sheets_7: 2094790724056269885
+      VaisseauSprite-Sheets_8: 5538884491459202562
+      VaisseauSprite-Sheets_9: 3274204699004112995
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

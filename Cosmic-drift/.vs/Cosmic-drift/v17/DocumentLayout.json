@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14339B09-1BF2-07CE-A2FF-CD737A79CA85}|Assembly-CSharp.csproj|c:\\users\\leahw\\onedrive - c\u00E9gep de victoriaville\\bureau\\cosmic-drift\\cosmic-drift\\assets\\scripts\\vaisseaumvmt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14339B09-1BF2-07CE-A2FF-CD737A79CA85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\vaisseaumvmt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14339B09-1BF2-07CE-A2FF-CD737A79CA85}|Assembly-CSharp.csproj|C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\assets\\scripts\\menuctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14339B09-1BF2-07CE-A2FF-CD737A79CA85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menuctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14339B09-1BF2-07CE-A2FF-CD737A79CA85}|Assembly-CSharp.csproj|C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14339B09-1BF2-07CE-A2FF-CD737A79CA85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 36,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VaisseauMvmt.cs",
+              "DocumentMoniker": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\Assets\\Scripts\\VaisseauMvmt.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VaisseauMvmt.cs",
+              "ToolTip": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\Assets\\Scripts\\VaisseauMvmt.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VaisseauMvmt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T16:10:31.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:06:52.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuCtrl.cs",
+              "DocumentMoniker": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\Assets\\Scripts\\MenuCtrl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuCtrl.cs",
+              "ToolTip": "C:\\Users\\leahw\\OneDrive - C\u00E9gep de Victoriaville\\Bureau\\Cosmic-drift\\Cosmic-drift\\Assets\\Scripts\\MenuCtrl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MenuCtrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:39:55.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
